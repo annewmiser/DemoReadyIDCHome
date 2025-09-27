@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="stlye.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="responsive.css" />
+    <title>Demo ReadyIDC</title>
+  </head>
+  <body>
+    <div class="mainContainer">
+      <!-- main containre -->
+
+      <section class="hero">
+        <!-- Background grain -->
+        <div class="grain"></div>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <!-- Logo -->
+          <div class="hero-logo">
+            <a href="#">
+              <img src="img/readyidc-logo2.png" alt="ReadyIDC logo" />
+            </a>
+          </div>
+
+          <!-- Text + CTA -->
+          <div class="hero-text">
+            <h1 class="hero-title">Core Infrastructure For Business</h1>
+            <p class="hero-subtitle">
+              Data Center & Internet Service Provider (ISP). We provide Cloud
+              Server, VPS, Hosting, Dedicated Server & Colocation. With more
+              than 20 years of experience.
+            </p>
+            <button class="btn-contact btnf15721">Contact Us</button>
+            <button class="btn-signIn btnf5f6f7">Sign In</button>
+          </div>
+          <div class="domain-search">
+        <label for="domainInput">Check the domain here</label>
+        <div class="domain-input-group">
+          <input type="text" id="domainInput" placeholder="Enter your domain name" />
+          <button class="btn-search">Search</button>
+        </div>
+        </div>
+      </section>
+      <!-- section hero -->
+
+      <div
+        class="mobileNavigationBar"
+        role="navigation"
+        aria-label="Mobile Navigation"
+      >
+        <!-- Navbar mobile -->
+        <div
+          class="hambergerMenu"
+          id="toggleMenu"
+          aria-controls="overlayMenu"
+          aria-expanded="false"
+          title="Open menu"
+        >
+          <span><i class="fa fa-bars" aria-hidden="true"></i></span>
+        </div>
+        <div class="linkSignIn"><a href="#">Sign In</a></div>
+      </div>
+      <!-- Navbar mobile -->
+
+      <div class="overlayMenu" id="overlayMenu" aria-hidden="true">
+        <!-- Fullscreen Overlay Menu -->
+        <div class="closeBtn" id="closeMenu">
+          <i class="fa fa-times"></i>
+        </div>
+        <ul id="mainMenu">
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT US</a></li>
+          <li class="taggleMenuMobile">
+            <a href="javascript:void(0)" id="toggleProductMenu">
+              PRODUCT & SERVICE <i class="fa fa-caret-down"></i>
+            </a>
+          </li>
+
+          <li><a href="#">BLOG &amp; NEWS</a></li>
+          <li><a href="#">PAYMENT</a></li>
+          <li><a href="#">CONTACT US</a></li>
+          <li>
+            <select aria-label="Language select">
+              <option value="">Thai</option>
+              <option value="">English</option>
+              <option value="">Chaina</option>
+            </select>
+          </li>
+        </ul>
+
+        <!-- Submenu สำหรับ PRODUCT & SERVICE -->
+        <div id="productMenu" style="display: none" class="productMenu">
+          <button id="backToMain" class="backBtn">
+            <i class="fa fa-arrow-left"></i> Back
+          </button>
+          <ul id="submenuMobile" class="submenuMobile">
+            <!-- เติมด้วย JS -->
+          </ul>
+        </div>
+      </div>
+      <!-- Fullscreen Overlay Menu -->
+
+      <div
+        class="fullscrennNavigationBar"
+        role="navigation"
+        aria-label="Desktop Navigation"
+      >
+        <!-- Navbar Desktop -->
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT US</a></li>
+          <li class="dropdownMenu" id="dropdownMenu">
+            <a href="javascript:void(0)"
+              >PRODUCT &amp; SERVICE <i class="fa fa-caret-down"></i
+            ></a>
+          </li>
+          <li><a href="#">BLOG &amp; NEWS</a></li>
+          <li><a href="#">PAYMENT</a></li>
+          <li><a href="#">CONTACT US</a></li>
+          <li>
+            <select aria-label="Language select">
+              <option value="">Thai</option>
+              <option value="">English</option>
+              <option value="">Chaina</option>
+            </select>
+          </li>
+        </ul>
+      </div>
+      <!-- Navbar Desktop -->
+
+      <div class="menuWrapper" id="menuWrapper" aria-hidden="true">
+        <!-- mega menu -->
+        <div class="left">
+          <!-- mega left -->
+          <ul>
+            <li data-category="publicCloud">PUBLIC CLOUD</li>
+            <li data-category="privateCloud">PRIVATE CLOUD</li>
+            <li data-category="cloudStorage">CLOUD STORAGE</li>
+            <li data-category="backupService">BACKUP SERVICE</li>
+            <li data-category="vps">VPS</li>
+            <li data-category="colo">COLO &amp; DEDICATED</li>
+            <li data-category="hosting">HOSTING &amp; DOMAIN</li>
+            <li data-category="email">EMAIL SERVICE</li>
+            <li data-category="network">NETWORK</li>
+            <li data-category="cybersecurity">CYBERSECURITY</li>
+            <li data-category="license">SOFTWARE LICENSE</li>
+            <li data-category="application">APPLICATION</li>
+          </ul>
+        </div>
+        <!-- mega left -->
+
+        <div class="right" id="subCategories">
+          <!-- mega right -->
+          <h3>เลือกหัวข้อหลักเพื่อดูรายละเอียด</h3>
+          <ul></ul>
+        </div>
+        <!-- mega right -->
+      </div>
+      <!-- mega menu -->
+
+      <!-- Promotion Slider -->
+      <div class="slider fade-section" id="slider">
+        <p class="textLineBreak">🔥HOT Promotions🔥</p>
+        <div class="slides fade active">
+          <img
+            src="img/540416592_1311629250969418_1418557540726071297_n.jpg"
+            alt="Promo 1"
+          />
+          <div class="containertextsilde">
+            <div class="textslideshow">
+              <h2>Promotion</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
+                quam cumque doloribus dolor natus atque vitae veritatis quae
+                quos omnis nemo quibusdam, sed, excepturi consequatur velit
+                placeat vero fugiat consequuntur nostrum aut alias molestiae.
+                Quaerat odio recusandae exercitationem saepe autem architecto
+                hic rerum. Excepturi, ullam quibusdam inventore consequuntur
+                aliquid iste.
+              </p>
+            </div>
+            <div class="btnordernow">
+              <button class="btnf15721">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="slides fade">
+          <img src="img/photo_2025-09-23_01-55-39.jpg" alt="Promo 2" />
+          <div class="containertextsilde">
+            <div class="textslideshow">
+              <h2>Promotion</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
+                quam cumque doloribus dolor natus atque vitae veritatis quae
+                quos omnis nemo quibusdam, sed, excepturi consequatur velit
+                placeat vero fugiat consequuntur nostrum aut alias molestiae.
+                Quaerat odio recusandae exercitationem saepe autem architecto
+                hic rerum. Excepturi, ullam quibusdam inventore consequuntur
+                aliquid iste.
+              </p>
+            </div>
+            <div class="btnordernow">
+              <button class="btnf15721">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="slides fade">
+          <img src="img/photo_2025-09-23_01-55-23.jpg" alt="Promo 3" />
+          <div class="containertextsilde">
+            <div class="textslideshow">
+              <h2>Promotion</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
+                quam cumque doloribus dolor natus atque vitae veritatis quae
+                quos omnis nemo quibusdam, sed, excepturi consequatur velit
+                placeat vero fugiat consequuntur nostrum aut alias molestiae.
+                Quaerat odio recusandae exercitationem saepe autem architecto
+                hic rerum. Excepturi, ullam quibusdam inventore consequuntur
+                aliquid iste.
+              </p>
+            </div>
+            <div class="btnordernow btnordernow">
+              <button class="btnf15721">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ปุ่มลูกศร -->
+        <a class="prev">&#10094;</a>
+        <a class="next">&#10095;</a>
+
+        <!-- จุด Bullet -->
+        <div class="dots" id="dots"></div>
+      </div>
+      <hr />
+      <div class="containerCertificated fade-section">
+        <div class="textright">
+          <h2>Safety certification standards</h2>
+          <p>
+            Certified to the international information security standards ISO
+            27001:2022 and CSA-STAR Level 1.
+          </p>
+        </div>
+        <div class="fleximgCertificated">
+          <div class="imgCertificated">
+            <img src="img/Star-Level-1-Badge.png" alt="" />
+          </div>
+          <div class="imgCertificated">
+            <img src="img/Mark-of-Trust-ISO-27001-Logo.png" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Partner Logos Section -->
+      <section
+        class="partners-section fade-section"
+        aria-labelledby="partners-title"
+      >
+        <div class="partners-inner">
+          <!-- Content: Heading + Subtitle (EN / TH) -->
+          <div class="partners-header">
+            <h2 id="partners-title">Our Trusted Partners</h2>
+            <p class="partners-sub">
+              Collaborating with leading technology and service providers to
+              bring you reliable infrastructure and support.
+            </p>
+            <!-- หรือภาษาไทย -->
+            <!--
+      <h2 id="partners-title">พันธมิตรของเรา</h2>
+      <p class="partners-sub">ร่วมมือกับผู้ให้บริการด้านเทคโนโลยีชั้นนำ เพื่อมอบโครงสร้างพื้นฐานที่เชื่อถือได้และการสนับสนุนครบวงจร</p>
+      -->
+          </div>
+
+          <!-- Logos grid (flex + wrap) -->
+          <div class="partners-grid" role="list">
+            <div class="partner" role="listitem">
+              <img src="img/partner1.png" alt="Partner 1" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner2.png" alt="Partner 2" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner3.png" alt="Partner 3" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner4.png" alt="Partner 4" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner5.png" alt="Partner 5" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner6.png" alt="Partner 6" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner7.png" alt="Partner 7" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner8.png" alt="Partner 8" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner9.png" alt="Partner 9" />
+            </div>
+            <div class="partner" role="listitem">
+              <img src="img/partner10.png" alt="Partner 10" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="containerCordService fade-section">
+        <h2 class="textLineBreak">Let us be your best partner</h2>
+        <p>Our solutions that help drive your business</p>
+        <div class="sliderProduct">
+          <div class="list">
+            <div class="item" style="--position: 1">
+              <div class="card">
+                <div class="icon">💻</div>
+                <h3>Web Hosting</h3>
+                <p>
+                  บริการโฮสติ้งคุณภาพสูงสำหรับธุรกิจของคุณ
+                  รองรับความเร็วสูงและปลอดภัย
+                </p>
+                <button>Read More</button>
+              </div>
+            </div>
+            <div class="item" style="--position: 2">
+              <div class="card">
+                <div class="icon">☁️</div>
+                <h3>Cloud VPS</h3>
+                <p>
+                  เซิร์ฟเวอร์เสมือนประสิทธิภาพสูง พร้อมปรับขนาดได้ตามความต้องการ
+                </p>
+                <button>Read More</button>
+              </div>
+            </div>
+            <div class="item" style="--position: 3">
+              <div class="card">
+                <div class="icon">🔒</div>
+                <h3>Security</h3>
+                <p>บริการด้านความปลอดภัย ครอบคลุม Firewall, DDoS Protection</p>
+                <button>Read More</button>
+              </div>
+            </div>
+            <div class="item" style="--position: 4">
+              <div class="card">
+                <div class="icon">📡</div>
+                <h3>Networking</h3>
+                <p>
+                  การเชื่อมต่อเครือข่ายที่เสถียรและรวดเร็วสำหรับองค์กรของคุณ
+                </p>
+                <button>Read More</button>
+              </div>
+            </div>
+            <div class="item" style="--position: 5">
+              <div class="card">
+                <div class="icon">⚙️</div>
+                <h3>Support</h3>
+                <p>ทีมงานซัพพอร์ตมืออาชีพพร้อมให้บริการคุณตลอด 24/7</p>
+                <button>Read More</button>
+              </div>
+            </div>
+              <div class="item" style="--position: 6">
+              <div class="card">
+                <div class="icon">💻</div>
+                <h3>Dedicated</h3>
+                <p>เครื่อง server ที่เสถียร์และคุณภาพสูง</p>
+                <button>Read More</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <!-- Why Choose Us (ReadyIDC theme) -->
+      <section class="why-section fade-section">
+        <div class="why-wrap">
+          <!-- left column -->
+          <div class="why-left">
+            <h2>Providing services that exceed user expectations</h2>
+            <p class="lead">
+              At ReadyIDC, we focus on providing services, including after-sales
+              service, to ensure that our customers can use our systems
+              efficiently and safely.
+            </p>
+
+            <div class="illustration">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1661878265739-da90bc1af051?q=80&w=1086&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="ReadyIDC illustration"
+              />
+            </div>
+          </div>
+
+          <!-- right column: stacked feature cards -->
+          <div class="why-right">
+            <article class="feature">
+              <div class="icon">
+                <!-- simple svg icon -->
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M3 12h18M3 6h18M3 18h18"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <div class="meta">
+                <h3>Thai Data Center Support</h3>
+                <p>
+                  We provide 24/7 support by a 100% Thai team with Data Centers
+                  located in Thailand. Experience high security, stable
+                  performance, and comprehensive services tailored to your
+                  business needs.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect
+                    x="3"
+                    y="7"
+                    width="18"
+                    height="10"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                  />
+                  <path
+                    d="M7 7v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="meta">
+                <h3>Service Hand On​</h3>
+                <p>
+                  Our 24/7 Remote & Smart Hands services support server reboots,
+                  cable management, equipment replacement, and
+                  troubleshooting—minimizing downtime and ensuring secure,
+                  reliable operations by professional experts.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect
+                    x="3"
+                    y="11"
+                    width="18"
+                    height="8"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                  />
+                  <path
+                    d="M7 11V7a5 5 0 0 1 10 0v4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="meta">
+                <h3>
+                  Data Center Interconnect: Fast and cost-effective connectivity
+                </h3>
+                <p>
+                  Seamlessly connect your data centers and cloud providers with
+                  low-latency, high-performance links—reducing costs, boosting
+                  transfer speeds, and ensuring long-term efficiency.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle
+                    cx="12"
+                    cy="8"
+                    r="2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                  />
+                  <path
+                    d="M5 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="meta">
+                <h3>Ultimate Data Security</h3>
+                <p>
+                  Protect your data with world-class cybersecurity, strict
+                  physical safeguards, 24/7 monitoring, and advanced
+                  firewalls—ensuring maximum safety so you can focus on your
+                  business worry-free.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog / Knowledge Section -->
+      <section class="blog-section fade-section" aria-labelledby="blog-title">
+        <div class="blog-wrap">
+          <!-- Left: Video -->
+          <div class="blog-left">
+            <h2 id="blog-title">Knowledge &amp; Blog</h2>
+            <p class="blog-lead">
+              Watch our latest tutorials and read practical articles to get the
+              most from your infrastructure.
+            </p>
+
+            <div class="video-card" role="region" aria-label="Featured video">
+              <!-- Responsive YouTube embed -->
+              <div class="video-embed">
+                <iframe
+                  width="1236"
+                  height="695"
+                  src="https://www.youtube.com/embed/-sLM6__Fggk"
+                  title="EP.16วิธีติดตั้ง OS ใหม่ด้วยตัวเอง EP 1"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div class="video-meta">
+                <h3>How to reinstall the OS yourself</h3>
+                <p class="meta">
+                  ReadyIDC Communication • 10 min • Published 2 days ago
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Blog list -->
+          <aside class="blog-right" aria-label="Recent articles">
+            <div class="posts">
+              <!-- Post 1 -->
+              <article class="post-card">
+                <img
+                  src="https://images.unsplash.com/photo-1690627931320-16ac56eb2588?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2xvdWQlMjBjb21wdXRpbmd8ZW58MHx8MHx8fDA%3D"
+                  alt="บทความ: การเลือก Cloud Server"
+                />
+                <div class="post-body">
+                  <h4 class="post-title">
+                    เลือก Cloud Server อย่างไรให้ตรงธุรกิจ
+                  </h4>
+                  <p class="post-meta">07 Sep 2025 · 4 min read</p>
+                  <p class="post-excerpt">
+                    แนะนำหลักการเลือกสเปคและแผนบริการสำหรับงานเว็บไซต์ ระบบ
+                    e-commerce และงาน data-intensive...
+                  </p>
+                  <a class="read-more" href="#">Read more →</a>
+                </div>
+              </article>
+
+              <!-- Post 2 -->
+              <article class="post-card">
+                <img
+                  src="https://media.istockphoto.com/id/1725655964/photo/backup-concept-with-cloud-technology.webp?a=1&b=1&s=612x612&w=0&k=20&c=YLzytF9eQySZcF6N6D8W87pNOTqpjL4chkdUIc1WSw4="
+                  alt="บทความ: Backup"
+                />
+                <div class="post-body">
+                  <h4 class="post-title">
+                    Backup & Restore: วิธีวางนโยบายสำรองข้อมูล
+                  </h4>
+                  <p class="post-meta">01 Sep 2025 · 6 min read</p>
+                  <p class="post-excerpt">
+                    ตั้งค่าการสำรองข้อมูลแบบอัตโนมัติ ใช้ snapshot และออกแบบแผน
+                    DR ให้ธุรกิจกลับมาทำงานได้เร็วที่สุด...
+                  </p>
+                  <a class="read-more" href="#">Read more →</a>
+                </div>
+              </article>
+
+              <!-- Post 3 -->
+              <article class="post-card">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3"
+                  alt="บทความ: Security"
+                />
+                <div class="post-body">
+                  <h4 class="post-title">
+                    พื้นฐานความปลอดภัยบน Cloud สำหรับ SMEs
+                  </h4>
+                  <p class="post-meta">25 Aug 2025 · 5 min read</p>
+                  <p class="post-excerpt">
+                    ตรวจสอบ checklist ความปลอดภัยพื้นฐานที่ธุรกิจควรมี เช่น
+                    firewall, secure access, และ encryption...
+                  </p>
+                  <a class="read-more" href="#">Read more →</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="more-posts">
+              <a class="btn-view-all" href="#">View all articles</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <hr />
+      <!-- Our Customer -->
+      <section
+        class="customers-section fade-section"
+        aria-labelledby="customers-title"
+      >
+        <div class="customers-inner">
+          <h2 id="customers-title" class="customers-title">
+            Thank you to customers who choose ReadyIDC.
+          </h2>
+
+          <div class="logo-grid" role="list">
+            <!-- replace these src with your real logo paths -->
+            <div class="logo" role="listitem">
+              <img src="img/APOLLO.png" alt="Apollo" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/bem-ทางด่วน.png" alt="BEM" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/dataxet-1.png" alt="DataXet" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download-1.png" alt="Download 1" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download.png" alt="Download" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/images-4.png" alt="Images 4" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/idin9_logo2.png" alt="IDIN9" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/Mahidol_U.png" alt="Mahidol University" />
+            </div>
+
+            <div class="logo" role="listitem">
+              <img src="img/APOLLO.png" alt="Apollo" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/bem-ทางด่วน.png" alt="BEM" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/dataxet-1.png" alt="DataXet" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download-1.png" alt="Download 1" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download.png" alt="Download" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/images-4.png" alt="Images 4" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/idin9_logo2.png" alt="IDIN9" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/Mahidol_U.png" alt="Mahidol University" />
+            </div>
+
+            <div class="logo" role="listitem">
+              <img src="img/APOLLO.png" alt="Apollo" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/bem-ทางด่วน.png" alt="BEM" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/dataxet-1.png" alt="DataXet" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download-1.png" alt="Download 1" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download.png" alt="Download" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/images-4.png" alt="Images 4" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/idin9_logo2.png" alt="IDIN9" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/Mahidol_U.png" alt="Mahidol University" />
+            </div>
+
+            <div class="logo" role="listitem">
+              <img src="img/APOLLO.png" alt="Apollo" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/bem-ทางด่วน.png" alt="BEM" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/dataxet-1.png" alt="DataXet" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download-1.png" alt="Download 1" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/download.png" alt="Download" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/images-4.png" alt="Images 4" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/idin9_logo2.png" alt="IDIN9" />
+            </div>
+            <div class="logo" role="listitem">
+              <img src="img/Mahidol_U.png" alt="Mahidol University" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+  <div class="reviews-header">
+    <h2>What Our Customers Say</h2>
+  </div>
+
+  <div class="reviews-slider fade-section">
+    <!-- Review Item -->
+    <div class="review-card">
+      <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Reviewer 1" class="avatar">
+      <h3>John Doe</h3>
+      <h4>Amazing Cloud Service</h4>
+      <p>The performance and reliability exceeded my expectations. Highly recommended!</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <div class="review-card">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Reviewer 2" class="avatar">
+      <h3>Sarah Lee</h3>
+      <h4>Trusted Partner</h4>
+      <p>Excellent customer support and flexible plans. Perfect for our growing business.</p>
+      <div class="stars">★★★★☆</div>
+    </div>
+
+    <div class="review-card">
+      <img src="https://plus.unsplash.com/premium_photo-1671656349218-5218444643d8?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Reviewer 3" class="avatar">
+      <h3>Michael Chan</h3>
+      <h4>Best Hosting Ever</h4>
+      <p>Secure, fast, and cost-effective. Everything we need for our infrastructure.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <div class="review-card">
+      <img src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Reviewer 4" class="avatar">
+      <h3>Amanda Smith</h3>
+      <h4>Superb Experience</h4>
+      <p>From migration to daily use, everything went smoothly and effortlessly.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+   <div class="review-card">
+  <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=687&auto=format&fit=crop" alt="Reviewer 1" class="avatar">
+  <h3>David Johnson</h3>
+  <h4>Fast & Reliable</h4>
+  <p>The cloud servers run incredibly fast with zero downtime. Perfect for our e-commerce site!</p>
+  <div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=764&auto=format&fit=crop" alt="Reviewer 2" class="avatar">
+  <h3>Sophia Martinez</h3>
+  <h4>Excellent Support</h4>
+  <p>The support team helped us migrate smoothly. Quick response and friendly service every time.</p>
+  <div class="stars">★★★★☆</div>
+</div>
+
+<div class="review-card">
+  <img src="https://images.unsplash.com/photo-1543610892-0b1f7e6d8ac1?q=80&w=687&auto=format&fit=crop" alt="Reviewer 3" class="avatar">
+  <h3>James Wilson</h3>
+  <h4>Secure & Scalable</h4>
+  <p>We needed strong security and the ability to scale fast. This platform delivers both flawlessly.</p>
+  <div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+  <img src="https://images.unsplash.com/photo-1623582854588-d60de57fa33f?q=80&w=1170&auto=format&fit=crop" alt="Reviewer 4" class="avatar">
+  <h3>Emily Chen</h3>
+  <h4>Great Value</h4>
+  <p>Affordable pricing with premium performance. Definitely the best investment for our startup.</p>
+  <div class="stars">★★★★☆</div>
+</div>
+ 
+</section>
+
+    </div>
+    <!-- main containre -->
+
+    <!-- FOOTER (ReadyIDC themed) -->
+    <footer class="site-footer fade-section" aria-labelledby="footer-heading">
+      <div class="footer-top">
+        <p class="footer-tagline">
+          Scale without limits on the infrastructure that grows with you
+        </p>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-inner">
+          <!-- column: logo -->
+          <div class="col col-logo" aria-hidden="false">
+            <a class="brand" href="/" aria-label="ReadyIDC home">
+              <img src="img/readyidc-logo2.png" alt="ReadyIDC logo" />
+            </a>
+            <p class="small">
+              Core Infrastructure for Business — Data Center, Cloud Server, VPS,
+              Hosting and Colocation.
+            </p>
+          </div>
+
+          <!-- column: about -->
+          <nav class="col" aria-label="About links">
+            <h4>About</h4>
+            <ul>
+              <li><a href="#">Company</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </nav>
+
+          <!-- column: services -->
+          <div class="col" aria-label="Services">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Cloud & VPS</a></li>
+              <li><a href="#">Colocation & Dedicated</a></li>
+              <li><a href="#">Backup & DR</a></li>
+              <li><a href="#">Network & DCI</a></li>
+            </ul>
+          </div>
+
+          <!-- column: contact -->
+          <div class="col" aria-label="Contact & Social">
+            <h4>Contact & Support</h4>
+            <address>
+              391/2 Sangfah Bldg. Fl.5-6, Bond Street Rd.,<br />
+              Bang Phut, Pakkret, Nonthaburi 11120 Thailand
+            </address>
+
+            <p class="contact-line">
+              Phone: <a href="tel:+6620000000">+66 2-000-0000</a>
+            </p>
+            <p class="contact-line">
+              Email: <a href="mailto:sales@readyidc.com">sales@readyidc.com</a>
+            </p>
+
+            <div class="social" aria-label="Social links">
+              <a href="#" class="social-btn" aria-label="Facebook">
+                <!-- facebook svg -->
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 12.07C22 6.56 17.52 2 12 2S2 6.56 2 12.07c0 4.99 3.66 9.12 8.44 9.93v-7.03H8.1v-2.9h2.34V9.41c0-2.31 1.37-3.59 3.47-3.59.99 0 2.03.18 2.03.18v2.23h-1.14c-1.12 0-1.47.7-1.47 1.41v1.71h2.5l-.4 2.9h-2.1v7.03C18.34 21.18 22 17.06 22 12.07z"
+                    fill="#fff"
+                  />
+                </svg>
+              </a>
+
+              <a href="#" class="social-btn" aria-label="YouTube">
+                <!-- youtube svg -->
+                <svg
+                  width="20"
+                  height="14"
+                  viewBox="0 0 24 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M23.5 1.8s-.2-1.6-.8-2.3c-.8-.8-1.7-.8-2.1-.9C17.4-1 12 0 12 0s-5.4-1-8.6-.4c-.4 0-1.3.1-2.1.9-.6.7-.8 2.3-.8 2.3S0 3.5 0 5.2v1.6c0 1.7.2 3.4.2 3.4s.2 1.6.8 2.3c.8.8 1.9.8 2.4.9 1.8.2 7.6.4 7.6.4s5.4-.1 8.6-.7c.4 0 1.3-.1 2.1-.9.6-.7.8-2.3.8-2.3s.2-1.7.2-3.4V5.2c0-1.7-.2-3.4-.2-3.4z"
+                    fill="#fff"
+                  />
+                  <path d="M9.5 5.8v4.4l4.1-2.2-4.1-2.2z" fill="#fff" />
+                </svg>
+              </a>
+
+              <a href="#" class="social-btn" aria-label="Line">
+                <!-- line svg -->
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path d="M4 22l2-7h-2V3h16v12h-2l2 7-8-4-8 4z" fill="#fff" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-buttons">
+      <!-- ปุ่มเลื่อนขึ้นบนสุด -->
+      <button class="btn" id="scrollTopBtn">⬆ ขึ้นบนสุด</button>
+
+      <!-- ปุ่ม Dropdown -->
+      <div
+        class="dropdownMenufixedbottomright"
+        id="dropdownMenufixedbottomright"
+      >
+        <button class="btn">📩 ติดต่อฝ่ายขาย</button>
+        <div class="dropdown-content">
+          <a href="mailto:sales@yourdomain.com">✉ Email</a>
+          <a href="https://line.me/ti/p/~yourlineid" target="_blank">💬 Line</a>
+        </div>
+      </div>
+
+      <!-- ปุ่มแชทบอท -->
+      <button class="btn chat-bot-btn">🤖 แชทกับ AI</button>
+    </div>
+
+    <script>
+      // Menu overlay
+      const toggleMenu = document.getElementById("toggleMenu");
+      const overlayMenu = document.getElementById("overlayMenu");
+      const closeMenu = document.getElementById("closeMenu");
+
+      toggleMenu.addEventListener("click", () => {
+        overlayMenu.classList.add("active");
+        overlayMenu.setAttribute("aria-hidden", "false");
+        toggleMenu.setAttribute("aria-expanded", "true");
+      });
+
+      closeMenu.addEventListener("click", () => {
+        overlayMenu.classList.remove("active");
+        overlayMenu.setAttribute("aria-hidden", "true");
+        toggleMenu.setAttribute("aria-expanded", "false");
+      });
+
+      /* Mega menu (desktop) toggle + submenu rendering */
+      const dropdownMenu = document.getElementById("dropdownMenu");
+      const menuWrapper = document.getElementById("menuWrapper");
+      const leftItems = menuWrapper.querySelectorAll(".left ul li");
+      const subCategories = document.getElementById("subCategories");
+
+      // submenu data with link (adjust URLs as needed)
+      const submenuData = {
+        publicCloud: [
+          "Cloud Server",
+          "Enterprise Cloud",
+          "Server",
+          "Cloud GPU",
+        ],
+        privateCloud: ["Proxmox VE"],
+        cloudStorage: [
+          "S3 / Block /File",
+          "Storage",
+          "OneDrive",
+          "Nextcloud Storage",
+        ],
+        backupService: ["Veeam Backup", "Proxmox Backup", "FTP Backup"],
+        vps: ["VPS Business", "VPS Game", "VPS GPU"],
+        colo: ["Colocation", "Dedicated Servers", "GPU Server"],
+        hosting: [
+          "Domain Register",
+          "Linux Hosting",
+          "WordPress Hosting",
+          "SSL Certificate",
+        ],
+        email: [
+          "Email Hosting",
+          "Microsoft 365",
+          "Google Workspace",
+          "Spam Experts – Email",
+          "Filtering",
+        ],
+        network: ["MPLS", "DC Connect", "VPN IPSec"],
+        cybersecurity: [
+          "DDoS Protection",
+          "Endpoint Security",
+          "Web Application Firewall",
+        ],
+        license: [
+          "Microsoft License",
+          "Proxmox VE",
+          "DirectAdmin",
+          "Plesk",
+          "cPanel & WHM",
+        ],
+        application: [
+          "WordPress",
+          "Kubernetes Cluster",
+          "MySQL / MariaDB Cluster",
+          "MongoDB",
+        ],
+      };
+
+      // Toggle mega menu visible on desktop click
+      dropdownMenu.addEventListener("click", (e) => {
+        if (window.innerWidth < 992) return;
+        const isShown = menuWrapper.classList.contains("show");
+        if (isShown) {
+          menuWrapper.classList.remove("show");
+          menuWrapper.setAttribute("aria-hidden", "true");
+        } else {
+          menuWrapper.classList.add("show");
+          menuWrapper.setAttribute("aria-hidden", "false");
+        }
+        // reset right content
+        subCategories.querySelector("ul").innerHTML = "";
+        subCategories.querySelector("h3").textContent =
+          "เลือกหัวข้อหลักเพื่อดูรายละเอียด";
+      });
+
+      // Handle clicks on left items to render sub items (with links)
+      leftItems.forEach((li) => {
+        li.addEventListener("click", () => {
+          const key = li.getAttribute("data-category");
+          const items = submenuData[key] || [];
+          subCategories.querySelector("h3").textContent = li.textContent;
+          const html = items
+            .map((i) => `<li><a href=#"">${i}</a></li>`)
+            .join("");
+          subCategories.querySelector("ul").innerHTML = html;
+        });
+      });
+
+      // Close mega menu if click outside (desktop)
+      // ปิดเมนูเมื่อคลิกนอกพื้นที่
+      document.addEventListener("click", (ev) => {
+        const target = ev.target;
+        if (!menuWrapper.contains(target) && !dropdownMenu.contains(target)) {
+          if (window.innerWidth >= 992) {
+            menuWrapper.classList.remove("show");
+            menuWrapper.setAttribute("aria-hidden", "true");
+          }
+        }
+      });
+
+      // ปิดเมนูเมื่อกด Escape
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          // ปิด overlay menu (mobile)
+          overlayMenu.classList.remove("active");
+
+          // ปิด mega menu (desktop)
+          if (menuWrapper.classList.contains("show")) {
+            menuWrapper.classList.remove("show");
+            menuWrapper.setAttribute("aria-hidden", "true");
+          }
+        }
+      });
+      // ปิด mega menu เมื่อหน้าจอน้อยกว่า 992
+      window.addEventListener("resize", () => {
+        if (window.innerWidth < 992) {
+          if (menuWrapper.classList.contains("show")) {
+            menuWrapper.classList.remove("show");
+            menuWrapper.setAttribute("aria-hidden", "true");
+          }
+        }
+      });
+      // menu mobile toggleProductMenu แสดง mega menu
+      const toggleProductMenu = document.getElementById("toggleProductMenu");
+      const submenuMobile = document.getElementById("submenuMobile");
+      const mainMenu = document.getElementById("mainMenu");
+      const productMenu = document.getElementById("productMenu");
+      const backToMain = document.getElementById("backToMain");
+
+      // ✅ สร้างเมนูย่อยจาก object
+      const submenuHTML = Object.entries(submenuData)
+        .map(([key, items]) => {
+          const title = key.replace(/([A-Z])/g, " $1"); // แยกคำเช่น publicCloud -> public Cloud
+          return `
+    <li>
+      <a href="javascript:void(0)" class="accordion">${title}<i class="fa fa-caret-down"></i></a>
+      <ul>
+        ${items
+          .map(
+            (i) =>
+              `<li><a href="/products/${i
+                .toLowerCase()
+                .replace(/\s+/g, "-")}">${i}</a></li>`
+          )
+          .join("")}
+      </ul>
+    </li>
+  `;
+        })
+        .join("");
+
+      submenuMobile.innerHTML = submenuHTML;
+
+      // ✅ คลิกที่ PRODUCT & SERVICE → เปิดเมนูย่อย
+      toggleProductMenu.addEventListener("click", (e) => {
+        e.preventDefault();
+        mainMenu.style.display = "none";
+        productMenu.style.display = "block";
+      });
+
+      // ✅ ปุ่ม Back → กลับไปเมนูหลัก
+      backToMain.addEventListener("click", () => {
+        productMenu.style.display = "none";
+        mainMenu.style.display = "block";
+      });
+
+      // ✅ Toggle submenu (accordion style)
+      submenuMobile.querySelectorAll(".accordion").forEach((acc) => {
+        acc.addEventListener("click", (e) => {
+          e.preventDefault();
+          const subList = acc.nextElementSibling;
+          const isOpen = subList.style.display === "block";
+
+          // ปิดทั้งหมดก่อน
+          submenuMobile
+            .querySelectorAll("ul")
+            .forEach((ul) => (ul.style.display = "none"));
+
+          // toggle เฉพาะที่เลือก
+          subList.style.display = isOpen ? "none" : "block";
+        });
+      });
+
+      // sildes Promotion
+      const slides = document.querySelectorAll(".slides");
+      const prev = document.querySelector(".prev");
+      const next = document.querySelector(".next");
+      const dotsContainer = document.getElementById("dots");
+      let slideIndex = 0;
+
+      // สร้าง bullet
+      slides.forEach((_, i) => {
+        const dot = document.createElement("span");
+        dot.classList.add("dot");
+        dot.addEventListener("click", () => showSlide(i));
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = document.querySelectorAll(".dot");
+
+      function showSlide(n) {
+        slides.forEach((slide) => (slide.style.display = "none"));
+        dots.forEach((dot) => dot.classList.remove("active"));
+        slides[n].style.display = "block";
+        dots[n].classList.add("active");
+        slideIndex = n;
+      }
+      function nextSlide() {
+        slideIndex = (slideIndex + 1) % slides.length;
+        showSlide(slideIndex);
+      }
+      function prevSlide() {
+        slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+        showSlide(slideIndex);
+      }
+
+      // Event
+      next.addEventListener("click", nextSlide);
+      prev.addEventListener("click", prevSlide);
+
+      // Swipe on mobile
+      let startX = 0;
+      document.getElementById("slider").addEventListener("touchstart", (e) => {
+        startX = e.touches[0].clientX;
+      });
+      document.getElementById("slider").addEventListener("touchend", (e) => {
+        let endX = e.changedTouches[0].clientX;
+        if (startX - endX > 50) nextSlide(); // swipe left
+        if (endX - startX > 50) prevSlide(); // swipe right
+      });
+
+      // Auto play
+      // setInterval(nextSlide, 10000);
+
+      // แสดง slide แรก
+      showSlide(slideIndex);
+
+      // ปุ่มเลื่อนขึ้นบนสุด
+      const scrollTopBtn = document.getElementById("scrollTopBtn");
+      window.onscroll = function () {
+        if (
+          document.body.scrollTop > 200 ||
+          document.documentElement.scrollTop > 200
+        ) {
+          scrollTopBtn.style.display = "block";
+        } else {
+          scrollTopBtn.style.display = "none";
+        }
+      };
+
+      scrollTopBtn.onclick = function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+      // ปุ่มติดต่อฝ่ายขาย และ ai chatbot
+      // Dropdown
+      const dropdown = document.getElementById("dropdownMenufixedbottomright");
+      dropdown.querySelector("button").onclick = function () {
+        dropdown.classList.toggle("showdropdown");
+      };
+
+      // ปิด dropdown ถ้าคลิกนอก
+      window.onclick = function (e) {
+        if (!e.target.matches("#dropdownMenufixedbottomright button")) {
+          dropdown.classList.remove("showdropdown");
+        }
+      };
+
+      // Chat bot event
+      document.querySelector(".chat-bot-btn").onclick = function () {
+        alert(
+          "เปิดหน้าต่างแชทบอท AI (คุณสามารถเชื่อมต่อ chatbot API ได้ที่นี่)"
+        );
+      };
+
+      // ใช้ Intersection Observer animation scolling fade
+      const sections = document.querySelectorAll(".fade-section");
+
+      const observer = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active"); // แสดงเมื่อเข้ามาใน viewport
+              // ถ้าอยากให้ fade แค่ครั้งเดียว
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.2, // เห็นอย่างน้อย 20% ถึงจะแสดง
+        }
+      );
+
+      sections.forEach((sec) => {
+        observer.observe(sec);
+      });
+    </script>
+  </body>
+</html>
